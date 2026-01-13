@@ -8,12 +8,6 @@
 
 A mobile-first movie discovery app built for the **Red Thread Innovations** technical assessment. Browse popular and top-rated movies using TheMovieDB (TMDB) API.
 
-<p align="center">
-  <img src="screenshots/discovery-popular.png" alt="Discovery Screen" width="280" />
-  &nbsp;&nbsp;
-  <img src="screenshots/movie-details.png" alt="Movie Details" width="280" />
-</p>
-
 ---
 
 ## Table of Contents
