@@ -1,0 +1,212 @@
+.details-page {
+  min-height: 100vh;
+  background-color: var(--color-light-bg);
+  color: var(--color-light-text);
+}
+
+.details-page__loading {
+  min-height: calc(100vh - var(--header-height));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.details-page__loading .loading {
+  color: var(--color-light-text-secondary);
+}
+
+.details-page__loading .loading__spinner-ring {
+  border-color: var(--color-light-bg);
+  border-top-color: var(--color-primary);
+}
+
+/* Title Banner */
+.details-page__banner {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--spacing-md) var(--spacing-md);
+}
+
+.details-page__title {
+  font-size: var(--font-size-xl);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+/* Main Content */
+.details-page__content {
+  padding: var(--spacing-md);
+}
+
+/* Movie Info Section */
+.details-page__info {
+  display: flex;
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+.details-page__poster {
+  flex-shrink: 0;
+  width: 100px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background-color: var(--color-dark-surface);
+}
+
+.details-page__poster img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.details-page__poster-placeholder {
+  width: 100%;
+  aspect-ratio: 2/3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-dark-surface);
+  color: var(--color-dark-text-secondary);
+  font-size: var(--font-size-xs);
+}
+
+.details-page__meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.details-page__year-runtime {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.details-page__year {
+  font-size: var(--font-size-lg);
+  font-weight: 500;
+  color: var(--color-light-text);
+}
+
+.details-page__runtime {
+  font-size: var(--font-size-sm);
+  color: var(--color-light-text-secondary);
+}
+
+.details-page__rating {
+  margin-top: var(--spacing-xs);
+}
+
+.details-page__rating-value {
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  color: var(--color-light-text);
+}
+
+.details-page__favorite-btn {
+  margin-top: auto;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background-color: var(--color-button-bg);
+  color: var(--color-button-text);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  transition: background-color var(--transition-fast);
+  text-align: center;
+}
+
+.details-page__favorite-btn:hover {
+  background-color: var(--color-dark-bg);
+}
+
+.details-page__favorite-btn:active {
+  background-color: var(--color-header-bg);
+}
+
+/* Overview Section */
+.details-page__overview {
+  margin-bottom: var(--spacing-lg);
+  line-height: 1.6;
+  color: var(--color-light-text);
+}
+
+/* Trailers Section */
+.details-page__trailers {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  padding-top: var(--spacing-md);
+}
+
+.details-page__section-title {
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: var(--color-light-text-secondary);
+  letter-spacing: 1px;
+  margin-bottom: var(--spacing-md);
+}
+
+.details-page__trailer-list {
+  list-style: none;
+}
+
+.details-page__trailer-item {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.details-page__trailer-item:last-child {
+  border-bottom: none;
+}
+
+.details-page__trailer-link {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) 0;
+  color: var(--color-light-text);
+  transition: color var(--transition-fast);
+}
+
+.details-page__trailer-link:hover {
+  color: var(--color-primary);
+}
+
+.details-page__play-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-light-text-secondary);
+}
+
+.details-page__trailer-link:hover .details-page__play-icon {
+  color: var(--color-primary);
+}
+
+.details-page__trailer-name {
+  font-size: var(--font-size-base);
+}
+
+/* Error state styling for light background */
+.details-page .error-state {
+  color: var(--color-light-text);
+}
+
+.details-page .error-state__icon {
+  color: var(--color-light-text-secondary);
+}
+
+.details-page .error-state__message {
+  color: var(--color-light-text-secondary);
+}
+
+.details-page .error-state__instructions {
+  background-color: var(--color-light-surface);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.details-page .error-state__instructions code {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+.details-page .error-state__instructions ol {
+  color: var(--color-light-text-secondary);
+}

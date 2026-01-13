@@ -1,0 +1,31 @@
+.segmented-control {
+  display: flex;
+  background-color: var(--color-dark-surface);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xs);
+  margin: var(--spacing-sm) var(--spacing-md);
+}
+
+.segmented-control__btn {
+  flex: 1;
+  padding: var(--spacing-sm) var(--spacing-md);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-dark-text-secondary);
+  border-radius: var(--radius-sm);
+  transition: all var(--transition-fast);
+}
+
+.segmented-control__btn:hover {
+  color: var(--color-dark-text);
+}
+
+.segmented-control__btn--active {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.segmented-control__btn--active:hover {
+  color: white;
+  background-color: var(--color-primary-dark);
+}

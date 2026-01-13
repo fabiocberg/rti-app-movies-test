@@ -1,0 +1,30 @@
+.poster-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-sm);
+  padding: var(--spacing-sm);
+}
+
+.poster-grid__empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  color: var(--color-dark-text-secondary);
+  font-size: var(--font-size-lg);
+}
+
+/* Larger screens - still mobile focused but allow 3 columns on tablets */
+@media (min-width: 480px) {
+  .poster-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-md);
+    padding: var(--spacing-md);
+  }
+}
+
+@media (min-width: 768px) {
+  .poster-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
